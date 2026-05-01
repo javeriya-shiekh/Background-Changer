@@ -1,0 +1,96 @@
+body{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+#container{
+    border: 5px solid black;
+    border-radius: 25px;
+    width: 85%;
+    max-width: 500px;
+    text-align: center;
+    height: auto;
+    min-height: 255px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f0f0;
+    box-shadow: 11px 11px 5px rgb(165, 161, 161);
+    padding: 20px;    
+    box-sizing: border-box;
+    animation: fadeIn 1.2s ease-out forwards;
+}
+
+button{
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 2.3rem;
+    width: 8.2rem;
+    box-shadow: 5px 5px 5px rgb(89, 87, 87);
+    border-radius: 5px;
+    font-size: clamp(1rem, 1vw, 1.2rem);
+    font-weight: bolder;
+}
+
+button:hover{
+    background-image: linear-gradient(to right, #06292c, #5d185d, rgb(17, 30, 71));
+    color: white;
+    box-shadow: 5px 5px 5px rgb(91, 237, 237);
+}
+
+h1{
+    font-family: "Leckerli One", cursive;
+    background-image: linear-gradient(to right, #06292c, #5d185d, rgb(17, 30, 71));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 7px 7px 5px rgb(19, 20, 20);
+    font-weight: bolder;
+    font-size: clamp(1.5rem, 5vw, 2.2rem);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+p{
+    font-family: "Leckerli One", cursive;
+    font-size: 1.2rem;
+   background-image: linear-gradient(to right, #06292c, #5d185d, rgb(17, 30, 71));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 7px 7px 5px rgb(19, 20, 20);
+    opacity: 0;
+    animation: fadeIn 1.5s ease-out 0.5s forwards;
+    font-weight: bolder; 
+    text-decoration: underline;
+}
+
+.button-row {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    width: 100%;
+}
+
+@media (max-width: 400px) {
+    .button-row {
+        flex-direction: column; 
+        align-items: center;
+    }
+    
+    button {
+        width: 100%; 
+        max-width: 200px;
+    }
+}
